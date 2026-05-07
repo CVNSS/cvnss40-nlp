@@ -1,0 +1,21 @@
+{
+  "name": "cvnss40-nlp",
+  "version": "0.1.0",
+  "description": "CVNSS4.0 tokenizer and feature extraction toolkit for Vietnamese NLP, ASR, OCR and diacritic restoration.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.js"
+  },
+  "keywords": [
+    "cvnss40",
+    "vietnamese",
+    "nlp",
+    "tokenizer",
+    "asr",
+    "ocr",
+    "diacritics"
+  ],
+  "author": "CVNSS technical scaffold contributors",
+  "license": "MIT"
+}
